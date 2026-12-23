@@ -9,7 +9,7 @@
 - 💻 I’m passionate about **Software Development & Web Development**
 - 🌱 I’m currently learning **Python, JavaScript, and Git/GitHub**
 - 👯 I’m looking to collaborate on **open-source projects**
-- 📫 How to reach me: your-real-email@example.com
+- 📫 How to reach me: bbbbbmmmmm120gmail.com
 
 ---
 
